@@ -1,2 +1,3 @@
-oi meu nome é marcos
-essa é a disciplina de devops
+Oi meu nome é Marcos
+Essa é a disciplina de devops!
+Agora enviando o arquivo ao GitHub.
